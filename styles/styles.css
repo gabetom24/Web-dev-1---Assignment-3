@@ -58,9 +58,9 @@ h2 {
 
 .fake-button {
   background-color: #e5af42;
-  align-self: center;
   line-height: 3;
   border: solid 1px black;
+  text-align: center;
 }
 
 a {
@@ -123,10 +123,8 @@ footer {
   height: 60px;
   font-weight: 200;
   text-align: center;
-  display: flex;
+  flex-direction: column;
   justify-content: center;
-  align-items: center;
-  flex-wrap: wrap 2;
   align-items: center;
 }
 
@@ -139,7 +137,32 @@ footer {
     - each fake-button on this page will be 250px wide with 150px of space between them.
     - the pair of fake-buttons will be centered on the page. HINT: can calculate the required margin to make them appear to be centered.
 */
+.index img {
+  width: 300px;
+  margin-left: 25px;
+  margin-bottom: 50px;
+}
 
+.index .about-us {
+  flex-grow: 1;
+}
+
+.index h2 {
+  line-height: 36px;
+}
+
+.index p {
+  margin-bottom: 12px;
+}
+
+.index .fake-button {
+  width: 250px;
+}
+
+.button-row {
+  justify-content: center;
+  gap: 150px;
+}
 /************* bookings page *************/
 
 /* TO-DO:
@@ -153,7 +176,42 @@ footer {
     - all items within the page will be centered within their available space.
 
 */
+.booking-page {
+  width: 600px;
+  margin: 0 auto;
+  font-size: 18px;
+  text-align: center;
+}
 
+.day-selector {
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 12px;
+}
+
+.day-selector li {
+  width: 60px;
+  border: 1px solid black;
+}
+
+.small-button {
+  border: 1px solid black;
+  padding: 5px;
+}
+
+.top-margin {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+#clear-button {
+  width: 200px;
+  margin: 0 auto;
+}
+
+.clicked {
+  background-color: #e5af42;
+}
 /************* contact page *************/
 /* TO DO:
     - the main section of the .contact page will be 420px tall, and centered.
